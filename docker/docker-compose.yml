@@ -1,0 +1,7 @@
+version: "3"
+services:
+  trio75:
+    build: .
+    restart: always
+    devices:
+      - "/dev/ttyUSB0:/dev/ttyUSB0"

@@ -1,0 +1,12 @@
+[Unit]
+Description=TRIO MQTT
+After=network-online.target
+
+[Service]
+ExecStart=/opt/trio75/venv/bin/python /opt/trio75/trio75_mqtt.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
