@@ -1,3 +1,6 @@
+![Python](https://img.shields.io/badge/python-3.11-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-stable-brightgreen)
 # TRIO 7.5 → MQTT → Home Assistant
 
 Bridge for ABB / FIMER / Power-One TRIO inverters to MQTT and Home Assistant.
@@ -30,3 +33,5 @@ cp .env.example .env
 nano .env
 
 ./venv/bin/python trio75_mqtt.py
+
+![kuva](images/image.png)
